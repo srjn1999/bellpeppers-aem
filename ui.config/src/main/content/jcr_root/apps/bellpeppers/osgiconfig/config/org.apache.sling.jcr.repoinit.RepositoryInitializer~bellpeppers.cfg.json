@@ -1,0 +1,7 @@
+{
+    "scripts": [
+        "create path (sling:OrderedFolder) /content/dam/bellpeppers",
+        "create path (nt:unstructured) /content/dam/bellpeppers/jcr:content",
+        "set properties on /content/dam/bellpeppers/jcr:content\n  set cq:conf{String} to /conf/bellpeppers\n  set jcr:title{String} to \"Bell Peppers AEM Project\"\nend"
+    ]
+}
